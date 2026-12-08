@@ -12,8 +12,6 @@ import {
   shape,
   worldchain,
   plumeMainnet,
-  abstract,
-  abstractTestnet,
   ronin,
   saigon,
   celo,
@@ -58,16 +56,6 @@ const worldchainWithIcon = {
 const plumeMainnetWithIcon = {
   ...plumeMainnet,
   iconUrl: '/chain-icons/plume.svg',
-}
-
-const abstractWithIcon = {
-  ...abstract,
-  iconUrl: '/chain-icons/abstract.svg',
-}
-
-const abstractTestnetWithIcon = {
-  ...abstractTestnet,
-  iconUrl: '/chain-icons/abstract.svg',
 }
 
 const roninWithIcon = {
@@ -119,8 +107,6 @@ export const SUPPORTED_CHAINS = [
   shapeWithIcon,
   worldchainWithIcon,
   plumeMainnetWithIcon,
-  abstractWithIcon,
-  abstractTestnetWithIcon,
   roninWithIcon,
   saigonWithIcon,
   celo,
@@ -175,14 +161,6 @@ export const rpcUrl = (key: string) => {
     [plumeMainnet.id]: {
       chain: plumeMainnetWithIcon,
       url: `https://phoenix-rpc.plumenetwork.xyz`,
-    },
-    [abstract.id]: {
-      chain: abstractWithIcon,
-      url: `https://abstract-mainnet.g.alchemy.com/v2/${key}`,
-    },
-    [abstractTestnet.id]: {
-      chain: abstractTestnetWithIcon,
-      url: `https://abstract-testnet.g.alchemy.com/v2/${key}`,
     },
     [ronin.id]: {
       chain: roninWithIcon,
