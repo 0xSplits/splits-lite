@@ -211,7 +211,7 @@ const UnsupportedNetwork = () => {
       <div className="text-xl">This chain isn&apos;t supported.</div>
       <div className="text-md">
         <Link
-          href="https://splits.org/protocol/docs/core/split-v2#addresses"
+          href="https://github.com/0xSplits/splits-lite/blob/main/src/constants/chains.ts"
           target="_blank"
           className="text-blue-400 underline hover:text-blue-700"
         >
